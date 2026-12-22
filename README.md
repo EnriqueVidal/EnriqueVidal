@@ -2,7 +2,7 @@
 
 **Senior full-stack engineer.** I build web products end to end, mostly with TypeScript, React and Node.js, and I've been doing it professionally since 2007.
 
-I'm open to **remote roles, freelance projects and collaborations**. I work from Canada, on Pacific time, in English and Spanish.
+I'm **available now for remote roles, freelance projects and collaborations**. I work from Canada, on Pacific time, in English and Spanish.
 
 **[Send me a message](https://cloverinteractive.com/contact)** · [LinkedIn](https://www.linkedin.com/in/enriquevidal/)
 
@@ -24,7 +24,7 @@ Most of my work is in private repositories, so here is what I can share.
 
 **AFAR Media: travel publishing** (2019 to 2020)
 
-- Moved the website from a Rails monolith to Node.js and Next.js
+- Worked with the team that moved the website from a Rails monolith to Node.js and Next.js
 - Built a parser that cleaned up years of articles for the new design, so editors didn't have to rewrite them
 
 **Deluxe Entertainment: digital content delivery** (2016 to 2019)
