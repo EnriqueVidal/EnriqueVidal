@@ -8,7 +8,13 @@ I'm **available now for remote roles, freelance projects and collaborations**. I
 
 ## Selected work
 
-Most of my work is in private repositories, so here is what I can share.
+Most of my work is in private repositories, so here is what I can share, starting with one you can read.
+
+**[docplan](https://github.com/cloverinteractive/docplan): less context for coding agents** (2026, open source)
+
+- Built and published an npm package that finds the exact section of a project's docs that a coding agent needs, so it doesn't read whole files
+- Measured on two real projects: finding an answer took 71% and 50% fewer tokens than opening the right file
+- Wrote it in TypeScript with no npm dependencies, using SQLite's full-text search
 
 **Aplo Group: AI email campaigns for a marketing SaaS** (2025 to 2026)
 
